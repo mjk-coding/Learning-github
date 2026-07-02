@@ -1,4 +1,4 @@
 # Learning-github
 This is my first Git repo.
 <br>
-Author: Blue Fang
+Author: Blue Fang (coder)
